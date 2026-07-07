@@ -75,6 +75,117 @@ server.registerTool(
     }
 );
 
+server.registerTool(
+    'add_eyes',
+    {
+        description: 'Add eyes to the monster. Requires a body first. Can add 1-3 eyes.',
+        inputSchema: z.object({
+            style: z.enum(['human', 'angry', 'cute', 'closed', 'dead', 'love', 'red']).describe('Eye style variant'),
+            count: z.number().int().min(1).max(3).optional().describe('Number of eyes (1-3, default 1)'),
+        }),
+    },
+    async ({ style, count }) => {
+        try {
+            const reply = await sendToGame('add_eyes', { style, count });
+            return { content: [{ type: 'text', text: reply.result }] };
+        } catch (err) {
+            return { content: [{ type: 'text', text: `Error: ${err.message}` }], isError: true };
+        }
+    }
+);
+
+server.registerTool(
+    'add_mouth',
+    {
+        description: 'Add a mouth to the monster. Requires a body first.',
+        inputSchema: z.object({
+            style: z.enum(['A', 'B', 'C', 'D', 'E', 'F', 'G', 'H', 'I', 'J']).describe('Mouth style variant (A-J)'),
+        }),
+    },
+    async ({ style }) => {
+        try {
+            const reply = await sendToGame('add_mouth', { style });
+            return { content: [{ type: 'text', text: reply.result }] };
+        } catch (err) {
+            return { content: [{ type: 'text', text: `Error: ${err.message}` }], isError: true };
+        }
+    }
+);
+
+server.registerTool(
+    'add_arms',
+    {
+        description: 'Add a mirrored pair of arms to the monster. Requires a body first.',
+        inputSchema: z.object({
+            color: z.enum(['blue', 'green', 'red', 'yellow', 'dark']).describe('Arm color'),
+            pose: z.enum(['A', 'B', 'C', 'D', 'E']).describe('Arm pose variant'),
+        }),
+    },
+    async ({ color, pose }) => {
+        try {
+            const reply = await sendToGame('add_arms', { color, pose });
+            return { content: [{ type: 'text', text: reply.result }] };
+        } catch (err) {
+            return { content: [{ type: 'text', text: `Error: ${err.message}` }], isError: true };
+        }
+    }
+);
+
+server.registerTool(
+    'add_legs',
+    {
+        description: 'Add a mirrored pair of legs to the monster. Requires a body first.',
+        inputSchema: z.object({
+            color: z.enum(['blue', 'green', 'red', 'yellow', 'dark']).describe('Leg color'),
+            pose: z.enum(['A', 'B', 'C']).describe('Leg pose variant'),
+        }),
+    },
+    async ({ color, pose }) => {
+        try {
+            const reply = await sendToGame('add_legs', { color, pose });
+            return { content: [{ type: 'text', text: reply.result }] };
+        } catch (err) {
+            return { content: [{ type: 'text', text: `Error: ${err.message}` }], isError: true };
+        }
+    }
+);
+
+server.registerTool(
+    'add_antennas',
+    {
+        description: 'Add antennas to the monster. Requires a body first.',
+        inputSchema: z.object({
+            color: z.enum(['blue', 'green', 'red', 'yellow', 'dark']).optional().describe('Antenna color (defaults to body color)'),
+            size: z.enum(['small', 'large']).optional().describe('Antenna size (default small)'),
+            count: z.number().int().min(1).max(3).optional().describe('Number of antennas (1-3, default 1)'),
+        }),
+    },
+    async ({ color, size, count }) => {
+        try {
+            const reply = await sendToGame('add_antennas', { color, size, count });
+            return { content: [{ type: 'text', text: reply.result }] };
+        } catch (err) {
+            return { content: [{ type: 'text', text: `Error: ${err.message}` }], isError: true };
+        }
+    }
+);
+
+server.registerTool(
+    'clear_monster',
+    {
+        description: 'Remove all monster parts and clear the stage.',
+        inputSchema: z.object({}),
+    },
+    async () => {
+        try {
+            const reply = await sendToGame('clear_monster', {});
+            return { content: [{ type: 'text', text: reply.result }] };
+        } catch (err) {
+            return { content: [{ type: 'text', text: `Error: ${err.message}` }], isError: true };
+        }
+    }
+);
+
 // --- TODO: define more tools here
 
 
