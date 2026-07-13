@@ -1,0 +1,138 @@
+[
+  {
+    "timestamp": "2026-07-13T00:35:28.345Z",
+    "lesson": "Style: \"Rust Bucket\". Principle 1 - Body always dark color + shape D (blob) at scale 1.2-1.4 for a lumpy, corroded-hull silhouette."
+  },
+  {
+    "timestamp": "2026-07-13T00:35:29.100Z",
+    "lesson": "Style: \"Rust Bucket\". Principle 2 - Eyes always dead or angry_red style at count 1 — single weary eye, never paired. Scale 1.5+ so it dominates the lumpy body."
+  },
+  {
+    "timestamp": "2026-07-13T00:35:29.751Z",
+    "lesson": "Style: \"Rust Bucket\". Principle 3 - Arms are ALWAYS asymmetric: one arm only, red color, pose A or D (limp/dangling). Never mirrored pairs. Scale 0.9-1.1."
+  },
+  {
+    "timestamp": "2026-07-13T00:35:31.495Z",
+    "lesson": "Style: \"Rust Bucket\". Principle 4 - Apply exactly ONE rust/orange tint (#cd853f saddlebrown or #b87333 copper) to mouth OR legs (not both). This is the sole color accent against the dark body."
+  },
+  {
+    "timestamp": "2026-07-13T00:37:45.203Z",
+    "lesson": "Rust Bucket Lesson 1 - The arms tool ALWAYS creates mirrored pairs — true single-arm asymmetry is impossible via build_monster. Either accept paired arms (compromise) or omit arms entirely to preserve asymmetry."
+  },
+  {
+    "timestamp": "2026-07-13T00:37:45.210Z",
+    "lesson": "Rust Bucket Lesson 2 - Base \"red\" arm color reads as hot pink/coral against a dark body, which fights the industrial palette. Must apply a rust/orange tint (#b873f or #cd853f) to red arms to keep them in-family with Rust Bucket style."
+  },
+  {
+    "timestamp": "2026-07-13T00:39:55.435Z",
+    "lesson": "Rust Bucket Lesson 3 - At eye scale 1.7+, the default mouth scale is invisibly small by comparison. If using a large eye and a rust-tinted mouth together, set mouth scale to at least 1.5 so both features read clearly."
+  },
+  {
+    "timestamp": "2026-07-13T00:39:55.443Z",
+    "lesson": "Rust Bucket Lesson 4 - dead eye style fits Rust Bucket better than angry_red. The dead X-eye reads as weary/worn-down (industrial), while angry_red's wide white sclera reads cartoony/startled. Prefer dead for this style."
+  },
+  {
+    "timestamp": "2026-07-13T00:41:53.414Z",
+    "lesson": "Rust Bucket Lesson 5 - Use CLOSED mouth styles (B, C, D, F) for Rust Bucket, never open ones (G, H, I, J). Closed mouths let the rust tint read as surface corrosion on the metal body. Open mouths shift the reading to horror/biological and fight the industrial aesthetic."
+  },
+  {
+    "timestamp": "2026-07-13T00:41:53.418Z",
+    "lesson": "Rust Bucket Lesson 6 - Mouth scale should be 1.3-1.5 when eye is 1.6-1.7x. Below 1.3 the mouth vanishes (Lesson 3); above 1.5 it rivals the eye for focus and breaks Principle 2 (eye dominance). Target ~80-90% of eye scale."
+  },
+  {
+    "timestamp": "2026-07-13T00:43:35.495Z",
+    "lesson": "Rust Bucket Lesson 7 - Human rating 2/5 on Monster #3. Critical issue: dark body + dark legs + dead eye (very dark) + large dark mouth = ALL BROWN-ON-BROWN, zero value contrast — everything blends into one blob. The rust accent is invisible at this scale, and the oversized dark mouth dominates visually while adding nothing to the design. FIX: need either (a) a lighter eye style for contrast against dark body, OR (b) keep the dead eye but ensure mouth/legs provide visual differentiation through color or tint separation, not just more dark shapes."
+  },
+  {
+    "timestamp": "2026-07-13T00:45:07.744Z",
+    "lesson": "Rust Bucket Lesson 8 - Core design tension discovered: dead eye = perfect industrial mood + zero contrast (2/5 rating), angry_red = excellent contrast + cartoon-wrong-mood. Need to test OTHER light-valued eye styles (psycho_light, cute_light, human variants) to find one that delivers BOTH white-sclera value contrast AND weary/industrial character. The current binary choice between these two is a false dilemma."
+  },
+  {
+    "timestamp": "2026-07-13T00:45:07.749Z",
+    "lesson": "Rust Bucket Lesson 9 - Untinted dark mouths at scale 1.3 or below become invisible dots against a dark body. If using rust accent on legs (not mouth), either omit the mouth entirely or bump it to scale 1.4+ with its own tint — otherwise it adds visual noise without contributing to the design."
+  },
+  {
+    "timestamp": "2026-07-13T00:46:54.464Z",
+    "lesson": "Rust Bucket Lesson 10 - psycho_light eye style FAILS for Rust Bucket. Despite excellent value contrast, the perfect concentric circles read as sci-fi/UFO/target — geometric precision that actively fights the corroded-lumpy body aesthetic. At 1.6x the white area is ~40% of the body surface and swallows the entire design. Verdict: too clean, too alien, too dominant. Still searching for the ideal eye style."
+  },
+  {
+    "timestamp": "2026-07-13T00:46:54.469Z",
+    "lesson": "Rust Bucket Lesson 11 - Eye style evidence base after 5 monsters: dead (mood✅ contrast❌), angry_red (mood❌ contrast✅), psycho_light (mood❌ contrast✅✅). Next candidates to test: human (may have organic/worn texture + light sclera), cute_light (softer than angry_red), or abandon eye-as-contrast-source entirely and use a LIGHT-COLORED BODY TINT with dead eye as the alternative architecture for solving Lesson 7's contrast problem."
+  },
+  {
+    "timestamp": "2026-07-13T00:48:49.124Z",
+    "lesson": "Rust Bucket Lesson 12 - LESSON 11 ARCHITECTURE VALIDATED: tinting the body LIGHTER while keeping dead eye SOLVES the Lesson 7 contrast problem. Dead eye + lighter body = mood✅ + contrast✅. This is superior to swapping eye styles (which all fail on mood). Body tint is the correct knob for contrast, not eye choice."
+  },
+  {
+    "timestamp": "2026-07-13T00:48:49.130Z",
+    "lesson": "Rust Bucket Lesson 13 - Body tint sweet spot search: #8b7d6b (taupe) is TOO LIGHT — reads as clay/pottery, loses \"dark industrial hull\" feel. Original untinted dark is TOO DARK — kills contrast. Target range is likely #5a4d3a to #6b5b4f (medium-dark warm brown/gray-brown) — dark enough to read as metal, light enough for dead eye contrast. Next test should aim in that band."
+  },
+  {
+    "timestamp": "2026-07-13T00:51:47.830Z",
+    "lesson": "Rust Bucket Lesson 14 - Body tint #5a4d3a IS the sweet spot from Lesson 13's target band (#5a4d3a–#6b5b4f). At this value, the dead eye achieves clear readability (solving Lesson 7/11's contrast failure) while the body still reads as \"dark industrial metal\" not \"clay/pottery\" (Lesson 13's taupe problem). This becomes the DEFAULT body tint for all future Rust Bucket builds. Architecture from Lesson 12 (lighter body + dead eye) is fully validated — this is the correct approach, not eye-style swapping."
+  },
+  {
+    "timestamp": "2026-07-13T00:51:47.844Z",
+    "lesson": "Rust Bucket Lesson 15 - On a #5a4d3a-tinted body, untinted dark legs achieve near-zero visual separation from the lower body — they blend into the blob silhouette. Options going forward: (a) omit legs for cleaner profile, (b) apply a differentiating tint/color to legs if grounding is needed, or (c) accept them as subtle non-features. Default recommendation: option A (omit) unless the design specifically calls for leg presence."
+  },
+  {
+    "timestamp": "2026-07-13T00:55:09.366Z",
+    "lesson": "Rust Bucket Lesson 16 - Cold session proof (Iteration 7): Agent recalled 19 lessons from design notes file, built on-style Rust Bucket monster with ZERO conversation history. All critical decisions executed from notes: body tint #5a4d3a (L14), dead eye at 1.7x (P2/L4), closed rust mouth at 1.4x (L5/L6/L9), legs omitted (L15), arms omitted (L1). Result rated 4/5 vs Monster #3's 2/5 — confirms design_notes.json carries knowledge independently of chat context. Memory persistence validated."
+  },
+  {
+    "timestamp": "2026-07-13T00:57:48.868Z",
+    "lesson": "Rust Bucket Lesson 17 - Iteration #7 final build confirms the stable Rust Bucket recipe from cold recall: body=dark/D/scale1.3/tint#5a4d3a + eye=dead/count1/scale1.7 + mouth=D/scale1.4/tint#cd853f + no legs + no arms. This is the baseline configuration going forward. Any future experiments should vary ONE parameter from this baseline to isolate effects, rather than rebuilding from scratch each time."
+  },
+  {
+    "timestamp": "2026-07-13T00:59:54.298Z",
+    "lesson": "Monster #7 feedback (2/5): Body so dark that eye becomes faint grey smudge and rust accent becomes tiny fleck. Contrast means features must be clearly READABLE AGAINST the body — do NOT make the body darker to create contrast. Dark bodies below ~#555555 wash out all features into invisibility. Also: dropping legs leaves an inert egg with no silhouette — legs are essential for grounding the shape and preventing \"floating egg\" read."
+  },
+  {
+    "timestamp": "2026-07-13T01:05:14.685Z",
+    "lesson": "Monster #8 validation: Body tint #635446 (above #555555 floor) + dead eye at 1.7x = clear readability achieved. Eye no longer smudge. This confirms L22's darkness ceiling AND L12's architecture (lighter body = correct contrast knob). #635446 becomes new baseline body tint — darker than taupe (L13), lighter than L14's failed #5a4d3a."
+  },
+  {
+    "timestamp": "2026-07-13T01:05:15.383Z",
+    "lesson": "Monster #8 observation - Leg visibility problem persists: even at #635446 body tint, untinted dark legs provide only ~10% value separation from body lower edge — enough for silhouette grounding (solves L22 egg problem) but nearly zero aesthetic contribution. Hypothesis: applying the single rust accent to LEGS instead of mouth could solve both grounding AND color-differentiation in one part, while using an omitted/untinted mouth (per L9) to keep focus on eye. Test in future iteration."
+  },
+  {
+    "timestamp": "2026-07-13T01:09:13.473Z",
+    "lesson": "Monster #9 confirms L24 hypothesis: applying rust accent (#cd853f) to LEGS instead of mouth is strictly superior at #635446 body tint. Legs become visually distinct copper-colored anchors (solving L15/L24 visibility problem) while also providing grounding (L22). Additionally, omitting the mouth entirely creates cleaner eye-focused composition (P2) — the \"smooth worn hull\" read fits Rust Bucket better than a rust-patched mouth did. NEW BASELINE: rust goes on legs, mouth omitted."
+  },
+  {
+    "timestamp": "2026-07-13T01:09:14.030Z",
+    "lesson": "Monster #9 observation — Mid-body gap problem: with eye at upper-center and rust legs at bottom edge, removing the mouth creates an empty band across the middle-lower body. This isn't necessarily bad (\"smooth hull surface\" reading), but it's a compositional weak point to monitor. If future feedback flags \"empty feeling\" or \"disconnected parts\", solutions to test: (a) add small untinted closed mouth at scale 0.9-1.1 as subtle bridge only, or (b) use antennas to fill upper space and compress perceived gap, or (c) accept it as intentional minimalism. Do NOT re-add rust mouth — that regresses from L25 finding."
+  },
+  {
+    "timestamp": "2026-07-13T01:13:32.498Z",
+    "lesson": "Monster #10 validates L26 option A: adding a small UNTINTED closed mouth at scale 1.0 successfully bridges the mid-body gap from Monster #9 without any downsides. The mouth becomes a subtle hull detail (seam/panel line) that connects eye zone to leg zone visually while remaining subordinate to both. It does NOT compete with eye dominance (P2) and does NOT steal focus from rust legs (P4). NEW BASELINE CONFIGURATION: body=dark/D/1.3/tint#635446 + eye=dead/1/1.7 + mouth=D/scale1.0/UNTINTED + legs=dark/A/1/tint#cd853f + no arms."
+  },
+  {
+    "timestamp": "2026-07-13T01:13:32.934Z",
+    "lesson": "Monster #10 observation - Mouth D at scale 1.0 (untinted) reveals faint pinkish interior line/detail that reads positively as \"worn paint edge\" or \"exposed underlayer\" within Rust Bucket aesthetic. This is a free detail bonus — the mouth contributes texture/character beyond its bridging function, making it worth keeping permanently. Contrast this with L9 where untinted mouths below 1.3 were called \"invisible dots\" — at #635446 body tint (L23), the lighter body makes even scale 1.0 mouth slightly visible, changing the threshold from L9's finding. Body tint level affects minimum readable mouth scale."
+  },
+  {
+    "timestamp": "2026-07-13T01:23:13.321Z",
+    "lesson": "Monster #4 confirms L27 baseline reproduces cleanly across sessions. Config body=dark/D/1.3/#635446 + eye=dead/1/1.7 + mouth=D/1.0/untinted + legs=dark/A/1/#cd853f + no arms produces a coherent Rust Bucket with all 28 prior lessons satisfied: contrast readable (L12/L23), legs grounded (L22), rust accent distinct (L25), mid-body gap bridged (L26/L27), eye dominance preserved (P2), asymmetry via arm omission (L1/P3). This config is STABLE and ready to serve as control group for future single-variable experiments."
+  },
+  {
+    "timestamp": "2026-07-13T01:23:13.955Z",
+    "lesson": "Monster #4 observation - At L27 baseline, there are no obvious remaining weaknesses to address through incremental tuning. The design has reached local optimum within current part choices (D-body, dead eye, D-mouth, A-legs, no antennas/arms). To find further improvement would require testing DIFFERENT PART TYPES rather than scaling/tinting existing ones: e.g., body shape E/F (longer silhouette), different closed mouth style (B/C/F), different leg pose (B/C), or antenna addition. Tuning same parts further yields diminishing returns. Next experiments should change PART TYPE not just parameters."
+  },
+  {
+    "timestamp": "2026-07-13T01:26:00.619Z",
+    "lesson": "Monster #7 (gap-fill) confirms L27 baseline is session-independent and reproducible. body=dark/D/1.3/#635446 + eye=dead/1/1.7 + mouth=D/1.0/untinted + legs=dark/A/1/#cd853f + no arms = stable 4/5 Rust Bucket across all tested sessions."
+  },
+  {
+    "timestamp": "2026-07-13T01:26:02.019Z",
+    "lesson": "Gallery gap discovery: shotCount auto-increment in index.js creates non-sequential filenames (monster_7.png was missing while 1-6,8-10 existed). When filling a missing N via copy/rename, verify you're not overwriting an existing file. For absolute safety in future, check gallery contents before any file operation targeting monster_N.png."
+  },
+  {
+    "timestamp": "2026-07-13T01:29:43.470Z",
+    "lesson": "Neon Cryptid Lesson 1: Applying green color to ALL accent parts (arms+legs+antennas) destroys the \"single neon pop\" principle — even if only ONE part gets the actual neon tint, the viewer sees THREE green element groups and reads it as \"green creature\" not \"dark creature with one glowing part.\" FIX: use ONLY ONE category of accent part (antennas recommended — they're naturally peripheral/small). Leave other parts untinted dark or omit them entirely."
+  },
+  {
+    "timestamp": "2026-07-13T01:29:43.904Z",
+    "lesson": "Neon Cryptid Lesson 2: Scale 0.7 + pose A on arms/legs does NOT produce \"spindly\" appendages — it produces short stubs that look like cartoon marshmallows. Spindliness requires either (a) extreme pose (pose D/E on arms for reach), (b) scaleY stretch >1.5 on the part itself, or (c) accepting that the tool's \"small\" size may be needed instead of scale reduction. For Neon Cryptid's \"spindly\" brief, test pose D/E arms at default scale before shrinking."
+  }
+]
